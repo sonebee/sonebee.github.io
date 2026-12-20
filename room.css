@@ -155,3 +155,47 @@ main>p{margin-bottom:6px}
  @keyframes love{0%{opacity:0;transform:translateY(22px) scale(.2)}28%{opacity:1;transform:scale(1.2) rotate(-12deg)}75%{opacity:1}100%{opacity:0;transform:translateY(-15px) scale(.8)}}
 }
 @media(prefers-reduced-motion:reduce){.buddy{transition:none}}
+
+/* Apricot, strawberry and honey */
+body{--cocoa:#512b23;--orange:#ea601c;--cream:#fff9ee;background:radial-gradient(ellipse at 5% 0%,#ffe6c2,transparent 38%),var(--cream);color:var(--cocoa)}
+h1{font-family:Nunito,sans-serif;font-weight:900;letter-spacing:-.075em;color:#532b21}
+h1::first-line{color:#dd5212}
+h1 span{color:#ee7180}
+header .mono{color:#8a3c18;font-weight:bold}
+header .mono:before{background:#ff7427;box-shadow:0 0 0 4px #ffdec0}
+main>p{color:#633e32}
+p a{color:#703015;background-image:linear-gradient(#ffcf72,#ffcf72)}
+.autograph,h2,footer{color:#834326}
+.autograph path:last-child{stroke:#ed617d}
+nav a{border-color:#eacfb8}
+nav img{background:var(--wash);padding:6px;width:31px;border-radius:11px;opacity:1}
+nav a:nth-child(1){--wash:#ffdfab}
+nav a:nth-child(2){--wash:#ffd5dc}
+nav a:nth-child(3){--wash:#ffeb9d}
+nav a:nth-child(4){--wash:#ffdbc5}
+nav a:after{color:#b74b14}
+small{color:#805140}
+footer button{background:#ffe5bc;padding:0 14px;border-radius:30px;min-height:36px}
+footer button[aria-pressed=true]{background:#ffd3cf}
+section{
+ background-color:#ffe2b3;
+ background-image:radial-gradient(ellipse at 52% 52%,#fff8de9e,transparent 69%),linear-gradient(#fff8e840 50%,transparent 50%),linear-gradient(90deg,#fff8e840 50%,transparent 50%);
+ background-size:auto,54px 54px,54px 54px;
+}
+section:before{content:'';position:absolute;inset:0 auto 0 0;width:20px;background:radial-gradient(circle at left,var(--cream) 15px,transparent 16px) left top/100% 31px repeat-y}
+.sky{background:radial-gradient(circle at var(--x,47%) var(--y,48%),#fffdf28c,transparent 48%)}
+.claw:before{background:#73371c;width:3px}
+.claw svg{stroke:#68351e}
+.claw circle:first-of-type{fill:#ff8635}
+.treat{filter:drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(1px 5px 0 #ae522229)}
+.hint{width:max-content;max-width:96%;left:50%;transform:translateX(-50%);background:#fffcf2;color:#713919;border-radius:40px;padding:12px 17px;box-shadow:0 4px #db772a30}
+.hint output{background:#ffcf85;color:#60301d;font-weight:bold}
+.hint button{min-height:24px}
+:focus-visible{outline:3px solid #ac450b;outline-offset:3px}
+@media(max-width:820px){
+ section{background-size:auto,36px 36px,36px 36px;border:0}
+ section:before{width:100%;height:14px;background:radial-gradient(circle at top,var(--cream) 11px,transparent 12px) top left/23px 100% repeat-x}
+ .hint{padding:8px 11px;bottom:5%}
+ nav a{gap:10px}
+}
+@media(max-width:360px){nav a{gap:6px}nav img{width:26px;padding:5px}small{font-size:11px}nav a:is(:hover,:focus-visible){padding-left:2px}}
